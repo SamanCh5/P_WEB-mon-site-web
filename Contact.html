@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projet Mercedes">
+    <meta name="keywords" content="apprendre, html, css, coder, code">
+    <meta name="author" content="Saman Hameed">
+    <meta name="copyright" content="© 2026.Mercedes-Benz Suisse AG. Tous droits réserés.">
+    <link href="media/img/icon.png" rel="icon" type="image/jpg">
+    <link rel="stylesheet" type="text/css" href="media/Style/style.css">
+    <title>Contactez-Nous | Mercedes</title>
+</head>
+<body>
+    <header class="top-page">
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="Marque.html">Marque</a></li>
+                <li><a href="Modèles.html">Modèles</a></li>
+            </ul>
+            <img src="media/img/icon.png" href="index.html">
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h1>Contactez-nous</h1>
+            <p>Vous avez une question ou souhaitez obtenir des informations ? Notre équipe est à votre disposition.</p>
+        </section>
+        <section>
+            <h2>01-Informations personnelles</h2>
+            <div>
+                <p>Civilité *</p>
+                <label><input type="radio" name="genre" value="Monsieur">Monsieur</label>
+                <label><input type="radio" name="genre" value="Madame">Madame</label>
+                <label><input type="radio" name="genre" value="Autre">Autre</label>
+            </div>
+            <div>
+                <div>
+                    <label for="lastname-id">Prénom *</label>
+                    <input type="text" id="lastname-id" name="firstname" required autocomplete="given-name" placeholder="Votre prénom">
+                    <label for="firstname-id">Nom *</label>
+                    <input type="text" id="firstname-id" name="lastname" required autocomplete="family-name" placeholder="Votre nom"><br>
+                </div>
+            </div>
+            <div>
+                <label for="birthdate-id">Date de naissance *</label>
+                <input type="date" id="birthdate-id" name="birthdate" required autocomplete="bday"><br>
+            </div>
+        </section>
+        <section>
+            <h2>02-Coordonnées</h2>
+            <label for="email-id">Adresse e-mail :</label>
+            <input type="email" id="email-id" name="email" required autocomplete="email" placeholder="Votre adresse e-mail"><br>
+        </section>
+    </main>
+</body>
+</html>
