@@ -1,0 +1,130 @@
+body{
+   margin:0;
+   padding:0;
+}
+header {
+    background-color: black;
+    padding:5px;
+}
+.top ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+
+    display:flex;
+    justify-content: left;
+    align-items: center;
+    flex-wrap:wrap;
+    gap: 1px;
+}
+.top li{
+    padding-left: 140px;
+    font-family: Arial, sans-serif ;
+    font-size: 15px;
+    display: inline-block;
+    margin:10px;
+    white-space: nowrap;
+}
+.top li:last-child{
+    justify-content: center;
+}
+.top a{
+    padding:5px;
+    text-decoration: none;
+    color:white;
+}
+.top a:hover {
+    background-color: rgb(70, 70, 70);
+    border-radius: 10px;
+}
+.logo img{
+    height: 50px;
+    width: 50px;
+}
+.logo img:hover{
+    background-color: black;
+}
+.home-img{
+    position: relative;
+    background-image: url(../img/1.jpg);
+    margin:0;
+    height: 1000px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.home-img h1{
+    position: absolute;
+    top: 50%;
+    left: 250px;
+}
+.middle{
+    padding:20px;
+}
+.middle-img{
+    display: flex;
+    justify-content: space-between;
+    border-radius: 50px;
+}
+.middle-img img{
+    border-radius: 10px;
+}
+.end{
+    padding: 20px;
+}
+footer {
+    background-color: black;
+    padding:5px;
+}
+.bottom ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+
+    display:flex;
+    justify-content: left;
+    align-items: center;
+    flex-wrap:wrap;
+    gap: 1px;
+}
+.bottom li{ 
+    color:white;
+    padding-left: 140px;
+    font-family: Arial, sans-serif ;
+    font-size: 15px;
+    display: inline-block;
+    margin:10px;
+    white-space: nowrap;
+}
+.bottom a{
+    text-decoration: none;
+    color:white;
+    padding:5px;
+}
+.bottom a:hover {
+    background-color: rgb(70, 70, 70);
+    border-radius: 10px;
+}
+
+.middle-model{
+    text-align: center;
+}
+.model-img-first{
+    display: flex;
+    justify-content: space-around; 
+    text-align: center;
+    margin-top: 50px;
+}
+.model-img-first img{
+    width: 300px;
+}
+.model-img-last{
+    display: flex;
+    text-align: center;
+    justify-content: space-around; 
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.model-img-last img{
+    width: 300px;
+}
