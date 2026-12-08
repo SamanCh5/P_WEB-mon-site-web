@@ -127,8 +127,14 @@ footer {
 .model-img-last div {
     background-color: #f2f2f2;
     padding: 20px;
+    padding-top:80px;
     border-radius: 10px;
-    text-align: center;
+    text-align:center;
+}
+.model-img-first h2,
+.model-img-last h2 {
+    margin-top: 0;
+    margin-bottom: 30px;
 }
 .model-img-first img,
 .model-img-last img {
@@ -145,7 +151,10 @@ footer {
     justify-content: center;
     gap: 30px;
     flex-wrap: wrap;
-    margin: 50px 20px;
+    margin-top: 30px;  
+}
+.model-img-last{
+    margin-bottom: 150px;
 }
 .middle-mark{
     padding: 40px;
@@ -273,4 +282,51 @@ footer {
 }
 .contact-form section:last-child p {
     text-align: center;
+}
+.author-profile {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 30px; 
+}
+.author-photo img {
+    width: 225px;
+    height: 300px;
+    border-radius: 10px;
+    display: block;
+}
+.author-description {
+    flex: 1;
+}
+.author-description h2 {
+    font-size: 26px;
+    font-weight: 400;
+}
+.author-description p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #444;
+}
+.interest-block {
+    margin-top: 30px;
+}
+.interest-block h2 {
+    font-size: 23px;
+    font-weight: 400;
+}
+.interest-block p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #444;
+    text-align: justify;
+}
+.author-car {
+    text-align: center;
+}
+.author-car img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: inline-block;
 }
