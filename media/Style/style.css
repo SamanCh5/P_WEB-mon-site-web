@@ -163,8 +163,12 @@ footer {
     align-items: center;
     gap: 30px;
     flex-wrap: wrap;
-    margin-top: 30px;  
-}
+    max-width: 1440px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+} 
 .model-img-last{
     margin-bottom: 150px;
 }
@@ -348,4 +352,144 @@ footer {
     height: auto;
     border-radius: 10px;
     display: inline-block;
+}
+
+
+@media screen and (max-width: 600px) {
+
+    .top nav {
+        grid-template-columns: 1fr auto;
+    }
+    .logo {
+        grid-column: 2;
+        justify-self: end;
+    }
+    .top li{
+        font-size: 12px;
+    }
+    .home-img {
+        height: 40vh;
+        min-height: 250px;
+    }
+    .home-img h1 {
+        font-size: 24px;
+        left: 50%;
+        top: 80%;
+        transform: translate(-50%, -50%);
+    }
+    .middle-img {
+        flex-direction: column;
+    }
+    .middle-img div {
+        width: 100%;
+        min-width: 0;
+    }
+    .middle-img img {
+        width: 100%;
+    }
+    .middle,
+    .end,
+    .bottom {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .middle {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .bottom ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: nowrap;
+        gap: 2px;
+    }
+    .bottom li {
+        font-size: 12px;
+        margin: 0;
+        white-space: nowrap;
+    }
+    .bottom a {
+        padding: 5px;
+    }
+    .middle-brand {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 20px 15px;
+    }
+    .brand-row,
+    .brand-row.reverse {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px;
+        margin-bottom: 25px;
+        gap: 15px;
+    }
+    .brand-text,
+    .brand-image {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .brand-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 10px;
+    }
+    .middle-model {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 30px 15px;
+    }
+    .model-img-first,
+    .model-img-last {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        box-sizing: border-box;
+        margin: 20px 0;
+        padding: 0 15px;
+    }
+    .model-img-first div,
+    .model-img-last div {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    .model-img-first img,
+    .model-img-last img {
+        width: 250px;
+        max-width: 100%;
+        height: auto;
+    }
+    .author-profile {
+        flex-direction: column;
+        text-align: center;
+    }
+    .middle > h1{
+        text-align: center;
+    }
+    .author-photo img {
+        max-width: 100%;
+        height: auto;
+    }
+    .author-car img {
+        width: 100%;
+        height: auto;
+    }
+    .contact-form {
+        width: 100%;
+        padding: 15px;
+    }
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    .bottom ul {
+        flex-wrap: wrap;
+        gap: 5px;
+    }
 }
