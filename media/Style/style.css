@@ -38,7 +38,8 @@ header div{
     text-decoration: none;
     color: white;
 }
-.top a:hover {
+.top a.active,
+.top a:hover{
     background-color: rgb(70, 70, 70);
     border-radius: 12px;
 }
@@ -92,6 +93,10 @@ header div{
     padding: 0;
     border-radius: 10px;
     text-align: left;
+}
+.middle-img h3,
+.middle-img p{
+    padding-left: 10px;
 }
 .middle-img img {
     width: 100%;
