@@ -76,7 +76,7 @@ header div{
 }
 .middle {
     padding: 20px;
-    max-width: 1440px;
+    max-width: 1650px;
     width: 100%;
     margin: 0px auto;  
 }
@@ -104,9 +104,14 @@ header div{
 }
 .end{
     padding: 20px;
-    max-width: 1440px;
+    max-width: 1650px;
     width: 100%;
     margin: 0px auto;
+    box-sizing: border-box;
+}
+.end p {
+    text-align: justify;
+    line-height: 1.5;
 }
 footer {
     background-color: black;
@@ -135,6 +140,7 @@ footer {
     color: white;
     padding: 10px;
 }
+.bottom a.active,
 .bottom a:hover {
     background-color: rgb(70, 70, 70);
     border-radius: 10px;
@@ -168,7 +174,7 @@ footer {
     align-items: center;
     gap: 30px;
     flex-wrap: wrap;
-    max-width: 1440px;
+    max-width: 1650px;
     width: 100%;
     margin: 30px auto;
     padding: 0 20px;
@@ -179,7 +185,7 @@ footer {
 }
 .middle-brand{
     padding: 40px;
-    max-width: 1440px;
+    max-width: 1650px;
     width: 100%;
     margin: 0px auto;
 }
@@ -232,7 +238,7 @@ footer {
     margin-bottom: 10px;
 }
 .contact-form {
-    max-width: 1440px;
+    max-width: 1650px;
     width: 100%;
     margin: 0px auto;
     padding: 30px;
